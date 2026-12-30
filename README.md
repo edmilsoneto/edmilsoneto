@@ -1,18 +1,18 @@
 # Edmilson Oliveira Neto
 
-**Desenvolvedor Full Stack · Estudante de Engenharia de Telecomunicações na UFC**
+**Estudante de Engenharia de Telecomunicações na UFC · Desenvolvimento web, Arduino e visão computacional**
 
 Fortaleza, Ceará · [LinkedIn](https://www.linkedin.com/in/edmilson-oliveira-neto-36682a376/)
 
-Desenvolvo aplicações web e sistemas embarcados. Boa parte dos meus projetos nasce na quadra de basquete, onde trabalho com equipes e acompanho de perto a organização dos jogos.
+Desenvolvo aplicativos web e projetos com Arduino e ESP32. Boa parte das ideias vem do basquete, onde trabalho com equipes e organização de jogos.
 
 ## Projetos em destaque
 
 ### Homeo Performance
 
-Criei e desenvolvi todo o aplicativo de acompanhamento de treinos, das interfaces ao banco de dados.
+Aplicativo de acompanhamento de treinos que desenvolvi, das telas ao banco de dados.
 
-Um dos desafios foi organizar a mesma rotina para três pessoas. O aluno registra como está e consulta a agenda. O treinador vê a equipe e pode abrir o histórico de um atleta. O administrador gerencia contas, planos e permissões. Fiquei responsável também pelos testes dos fluxos de cada perfil.
+Um dos desafios foi organizar a mesma rotina para três pessoas. O aluno registra como está e consulta a agenda. O treinador vê a equipe e pode abrir o histórico de um atleta. O administrador gerencia contas, planos e permissões. Também cuidei dos testes de cada perfil.
 
 ### Zapt Go
 
